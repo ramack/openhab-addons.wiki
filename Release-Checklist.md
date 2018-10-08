@@ -10,3 +10,7 @@ For publishing a release we should do:
     `git checkout resolReleases`
     `git commit org.openhab.binding.resol-2.2.0.jar`
 - publish on marketplace
+
+if you get
+`java.lang.UnsupportedClassVersionError: org/eclipse/tycho/core/p2/P2ArtifactRepositoryLayout : Unsupported major.minor version 52.0`
+you likely forgot to set the PATH to the correct JDK.
